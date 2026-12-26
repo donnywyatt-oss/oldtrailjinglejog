@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Crozet Jingle Jog//crozetjinglejog.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jinglejog-2027@crozetjinglejog.com
+DTSTAMP:20261226T000000Z
+DTSTART:20271225T160000Z
+DTEND:20271225T173000Z
+SUMMARY:Crozet Jingle Jog 5K
+DESCRIPTION:14th annual Crozet Jingle Jog 5K. Free\, all welcome: runners\, walkers\, bikers\, strollers and leashed pets. Please arrive a few minutes early for the 11 AM start. Benefiting Grace Grocery. https://crozetjinglejog.com
+LOCATION:Claremont Lane in front of The Lodge at Old Trail\, Crozet\, VA
+URL:https://crozetjinglejog.com/
+END:VEVENT
+END:VCALENDAR

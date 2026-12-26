@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Crozet Jingle Jog 5K</title>
-  <meta name="description" content="The Crozet Jingle Jog 5K on Christmas Day: a free, festive community run, walk and ride at Old Trail in Crozet, Virginia, benefiting Grace Grocery food bank.">
+  <meta name="description" content="The Crozet Jingle Jog 5K: a free, festive Christmas morning run, walk and ride at Old Trail in Crozet, Virginia, benefiting Grace Grocery. See the 2026 recap and save the date for Christmas 2027.">
   <meta property="og:title" content="Crozet Jingle Jog 5K">
-  <meta property="og:description" content="Free, festive, and open to all: runners, walkers, bikers, strollers and leashed pets. Christmas Day, December 25. Race starts at 11 AM on Claremont Lane in front of The Lodge at Old Trail; please arrive a few minutes early. Snow or shine (or rain!). Plenty of parking right next to the start.">
-  <meta property="og:image" content="https://crozetjinglejog.com/images/start-crowd.jpg">
+  <meta property="og:description" content="Thank you, Crozet! Over 165 runners, walkers and riders jingled through Old Trail on Christmas morning 2026. Mark your calendars: the 14th annual Jingle Jog is Christmas Day 2027 at 11 AM.">
+  <meta property="og:image" content="https://crozetjinglejog.com/images/2026-crowd.jpg">
   <meta property="og:url" content="https://crozetjinglejog.com/">
   <link rel="canonical" href="https://crozetjinglejog.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -18,10 +18,10 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Crozet Jingle Jog 5K",
+    "name": "Crozet Jingle Jog 5K 2027",
     "description": "A free, festive community 5K run, walk and ride at Old Trail in Crozet, Virginia. No fee, no registration, no timing. All are welcome: runners, walkers, bikers, strollers and leashed pets. Benefiting Grace Grocery, Crozet's food bank.",
-    "startDate": "2026-12-25T11:00:00-05:00",
-    "endDate": "2026-12-25T12:30:00-05:00",
+    "startDate": "2027-12-25T11:00:00-05:00",
+    "endDate": "2027-12-25T12:30:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "isAccessibleForFree": true,
@@ -37,15 +37,15 @@
       }
     },
     "image": [
-      "https://crozetjinglejog.com/images/start-crowd.jpg",
-      "https://crozetjinglejog.com/images/refreshments.jpg"
+      "https://crozetjinglejog.com/images/2026-crowd.jpg",
+      "https://crozetjinglejog.com/images/2026-lineup.jpg"
     ],
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "validFrom": "2026-11-22T00:00:00-05:00",
+      "validFrom": "2026-12-26T00:00:00-05:00",
       "url": "https://crozetjinglejog.com/"
     },
     "performer": {
@@ -118,7 +118,7 @@
       padding: 96px 0 88px;
       background:
         linear-gradient(180deg, rgba(11,36,27,0.55) 0%, rgba(11,36,27,0.82) 75%, var(--pine-deep) 100%),
-        url("images/start-crowd.jpg") center 35% / cover no-repeat;
+        url("images/2026-crowd.jpg") center 40% / cover no-repeat;
     }
     .hero .badge {
       display: inline-block; background: var(--berry); color: #fff; font-weight: 700;
@@ -256,22 +256,42 @@
     .alert-bar strong { font-size: 1.05rem; }
     .alert-bar .updated { display: inline-block; margin-left: 8px; font-size: 0.85rem; opacity: 0.8; }
     @media (max-width: 560px) { .alert-bar .updated { display: block; margin: 2px 0 0; } }
+
+    /* Recap */
+    .stats { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 32px; }
+    .stat-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; text-align: center; }
+    .stat-card .num { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: 2.6rem; color: var(--berry); line-height: 1; }
+    .stat-card .lbl { color: var(--ink-soft); margin-top: 8px; font-weight: 500; }
+    .recap-media { display: grid; gap: 24px; grid-template-columns: 1.4fr 1fr; align-items: center; margin-top: 40px; }
+    @media (max-width: 820px) { .recap-media { grid-template-columns: 1fr; } }
+    .recap-media video { width: 100%; border-radius: var(--radius); display: block; background: #000; aspect-ratio: 16 / 9; object-fit: cover; }
+    .recap-media .caption { font-size: 0.9rem; color: var(--ink-soft); margin-top: 8px; }
+    .news + .news { margin-top: 12px; }
+    .gallery-2026 { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; margin-top: 32px; }
+    .gallery-2026 img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+    @media (max-width: 720px) { .gallery-2026 { grid-template-columns: 1fr; } }
+    .subhead { font-family: "Fraunces", Georgia, serif; font-size: 1.5rem; color: var(--pine); margin-top: 48px; }
+    .save-date {
+      margin-top: 32px; background: var(--berry); color: #fff; border-radius: var(--radius);
+      padding: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between;
+    }
+    .save-date .when { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.15; }
+    .save-date .where { opacity: 0.92; margin-top: 6px; }
+    .save-date .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-light { background: #fff; color: var(--berry); }
+    .btn-light:hover { background: var(--cream); color: var(--berry-dark); }
+    .btn-outline-light { border: 2px solid rgba(255,255,255,0.7); color: #fff; }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.12); color: #fff; }
   </style>
 </head>
 <body>
-  <!-- Race update banner: edit the message and "Updated" time here, or delete this block to remove it -->
-  <div class="alert-bar" role="status">
-    <strong>&#x2744;&#xFE0F; Bundle up! Race is still on even with cold temps.</strong>
-    <span class="updated">As of Thursday, 12/24, at 5 PM</span>
-  </div>
-
   <nav>
     <div class="wrap">
       <a class="brand" href="#top">Crozet Jingle Jog <span>5K</span></a>
       <ul>
-        <li><a href="#details">Details</a></li>
+        <li><a href="#recap">2026 Recap</a></li>
+        <li><a href="#next">Christmas 2027</a></li>
         <li><a href="#course">Course</a></li>
-        <li><a href="#where">Where</a></li>
         <li><a href="#give">Give</a></li>
         <li><a href="#story">Our Story</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -281,32 +301,77 @@
 
   <header class="hero" id="top">
     <div class="wrap">
-      <span class="badge">Free &middot; All welcome</span>
-      <h1>Crozet Jingle Jog<span class="five">5K Run, Walk &amp; Ride</span></h1>
-      <p class="tagline">A festive Old Trail tradition since 2013. Wear your holiday best and jingle all the way.</p>
+      <span class="badge">Thank you, Crozet!</span>
+      <h1>Crozet Jingle Jog<span class="five">2026 Recap</span></h1>
+      <p class="tagline">Over 165 runners, walkers and riders jingled through Old Trail on Christmas morning. Thank you for making our 13th annual Jingle Jog one to remember!</p>
       <div class="facts">
-        <div class="fact"><div class="k">When</div><div class="v">Christmas Day, Fri Dec 25</div></div>
-        <div class="fact"><div class="k">Race starts</div><div class="v">11:00 AM sharp</div></div>
-        <div class="fact"><div class="k">Where</div><div class="v">Claremont Ln, in front of The Lodge</div></div>
-        <div class="fact"><div class="k">Cost</div><div class="v">Free, no sign-up</div></div>
+        <div class="fact"><div class="k">Jinglers</div><div class="v">165+</div></div>
+        <div class="fact"><div class="k">Benefiting</div><div class="v">Grace Grocery</div></div>
+        <div class="fact"><div class="k">Next Jingle Jog</div><div class="v">Christmas 2027, 11 AM</div></div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#where">Find the start</a>
-        <a class="btn btn-ghost" href="#give">Support Grace Grocery</a>
+        <a class="btn btn-primary" href="#recap">See the recap</a>
+        <a class="btn btn-ghost" href="#next">Save the date for 2027</a>
       </div>
     </div>
   </header>
 
-  <section id="details">
+  <section id="recap">
     <div class="wrap">
-      <span class="eyebrow">The details</span>
-      <h2>Just show up and have fun</h2>
-      <p class="lead">No fee, no registration, no chip, no timing. Come as you are, or better yet, come in costume.</p>
+      <span class="eyebrow">Christmas morning 2026</span>
+      <h2>What a jingle!</h2>
+      <p class="lead">Santa hats, bikes, strollers, pups and plenty of holiday cheer filled Claremont Lane for the 13th annual Crozet Jingle Jog. Thank you to everyone who came out, and to everyone who gave to help our neighbors at Grace Grocery.</p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">165+</div><div class="lbl">runners, walkers and riders</div></div>
+        <div class="stat-card"><div class="num">13th</div><div class="lbl">annual Jingle Jog</div></div>
+        <div class="stat-card"><div class="num">$0</div><div class="lbl">to join, as always</div></div>
+        <div class="stat-card"><div class="num">~80</div><div class="lbl">households Grace Grocery serves each week</div></div>
+      </div>
+      <div class="recap-media">
+        <div>
+          <video src="images/2026-start.mp4" poster="images/2026-start-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video of the crowd heading off from the start of the 2026 Jingle Jog"></video>
+          <p class="caption">And they&rsquo;re off! The 2026 Jingle Jog heads out from Claremont Lane.</p>
+        </div>
+        <div>
+          <h3 class="subhead" style="margin-top:0">In the news</h3>
+          <a class="news" style="margin-top:16px" href="https://www.29news.com/2026/12/25/crozet-families-begin-christmas-morning-with-jingle-jog-that-benefits-grace-grocery/" target="_blank" rel="noopener">
+            <span class="tag">Watch</span>
+            <span><strong>Crozet families begin Christmas morning with Jingle Jog that benefits Grace Grocery</strong><span class="src">29 News &middot; December 25, 2026</span></span>
+          </a>
+          <a class="news" href="https://www.29news.com/2025/12/25/crozet-jingle-jog-returns-12th-year/" target="_blank" rel="noopener">
+            <span class="tag">2025</span>
+            <span><strong>Crozet Jingle Jog returns for 12th year</strong><span class="src">29 News &middot; December 25, 2025</span></span>
+          </a>
+        </div>
+      </div>
+      <h3 class="subhead" id="photos">Photos from 2026</h3>
+      <div class="gallery-2026">
+        <img src="images/2026-crowd.jpg" alt="A big crowd in Santa hats with bikes and a golden retriever gathered on Claremont Lane before the 2026 Jingle Jog" loading="lazy">
+        <img src="images/2026-lineup.jpg" alt="Runners, walkers and kids on bikes lined up in the sunshine for the 2026 start" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="next" class="course">
+    <div class="wrap">
+      <span class="eyebrow">Save the date</span>
+      <h2>See you Christmas morning 2027!</h2>
+      <p class="lead">Mark your calendars for the 14th annual Crozet Jingle Jog 5K. Same festive spirit, same great cause, and still no fee, no registration and no timing.</p>
+      <div class="save-date">
+        <div>
+          <div class="when">Saturday, December 25, 2027 &middot; 11 AM</div>
+          <div class="where">Claremont Lane in front of The Lodge at Old Trail, Crozet</div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-light" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Crozet+Jingle+Jog+5K&amp;dates=20271225T160000Z/20271225T173000Z&amp;details=14th+annual+Crozet+Jingle+Jog+5K.+Free%2C+all+welcome.+Benefiting+Grace+Grocery.+https%3A%2F%2Fcrozetjinglejog.com&amp;location=Claremont+Lane+in+front+of+The+Lodge+at+Old+Trail%2C+Crozet%2C+VA" target="_blank" rel="noopener">Add to Google Calendar</a>
+          <a class="btn btn-outline-light" href="jinglejog-2027.ics" download>Apple / Outlook calendar</a>
+        </div>
+      </div>
       <div class="grid">
         <div class="card">
           <div class="icon" aria-hidden="true">🕚</div>
           <h3>Race starts at 11 AM</h3>
-          <p>Friday, December 25, 2026. Please arrive a few minutes early and gather on Claremont Lane in front of The Lodge at Old Trail so you&rsquo;re ready to go at 11. There&rsquo;s plenty of parking in the lot right next to the start.</p>
+          <p>Please arrive a few minutes early and gather on Claremont Lane in front of The Lodge at Old Trail so you&rsquo;re ready to go at 11. There&rsquo;s plenty of parking in the lot right next to the start.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">🎁</div>
@@ -331,7 +396,7 @@
     </div>
   </section>
 
-  <section class="course" id="course">
+  <section id="course">
     <div class="wrap two-col">
       <div>
         <span class="eyebrow">The course</span>
@@ -360,7 +425,7 @@
       <div>
         <span class="eyebrow">Where to meet</span>
         <h2>On Claremont Lane, in front of The Lodge at Old Trail</h2>
-        <p class="lead">Look for the crowd in Santa hats. We gather on <strong>Claremont Lane in front of The Lodge at Old Trail</strong> in Crozet, Virginia, on Christmas Day, Friday, December 25.</p>
+        <p class="lead">Look for the crowd in Santa hats. We gather on <strong>Claremont Lane in front of The Lodge at Old Trail</strong> in Crozet, Virginia, on Christmas morning.</p>
         <p class="lead" style="margin-top:12px">&#x1F17F;&#xFE0F; <strong>Plenty of parking</strong> is available in the parking lot right next to where the race starts.</p>
         <p class="lead" style="margin-top:12px"><strong>The race starts at 11 AM, so please arrive a few minutes early</strong> to say hello, drop off your donation and line up.</p>
         <div class="cta-row" style="justify-content:flex-start">
@@ -378,9 +443,9 @@
   <section class="give" id="give">
     <div class="wrap">
       <span class="eyebrow">Race beneficiary</span>
-      <h2>Running for Grace Grocery</h2>
+      <h2>Thank you for supporting Grace Grocery</h2>
       <div class="two-col">
-        <p class="lead"><a href="https://www.crozetunitedmethodist.com/grace-grocery/" target="_blank" rel="noopener">Grace Grocery</a> is Crozet's food bank, serving neighbors right here in our community. The Jingle Jog is free, so please consider giving to help a neighbor in need this season.</p>
+        <p class="lead"><a href="https://www.crozetunitedmethodist.com/grace-grocery/" target="_blank" rel="noopener">Grace Grocery</a> is Crozet's food bank, serving neighbors right here in our community. Thank you to everyone who gave on race day! Hunger doesn&rsquo;t take a holiday, so gifts are welcome all year long.</p>
         <div>
           <div class="stat">~80</div>
           <p style="color:#d6e6dc">local households served on average every week</p>
@@ -389,13 +454,13 @@
       <div class="ways">
         <div class="way">
           <div class="icon" aria-hidden="true">💵</div>
-          <h3>Cash on race day</h3>
-          <p>Bring a cash donation to the start. Every dollar helps stock the shelves.</p>
+          <h3>Cash at the race</h3>
+          <p>Bring a cash donation to the start next Christmas. Every dollar helps stock the shelves.</p>
         </div>
         <div class="way">
           <div class="icon" aria-hidden="true">🥫</div>
           <h3>Bring a canned good</h3>
-          <p>Drop off a can or non-perishable item for a neighbor in need.</p>
+          <p>Bring a can or non-perishable item to the race for a neighbor in need.</p>
         </div>
         <div class="way">
           <div class="icon" aria-hidden="true">💻</div>
@@ -494,7 +559,7 @@
     <div class="wrap">
       <strong>Crozet Jingle Jog 5K</strong>
       A free community event at Old Trail in Crozet, Virginia, organized by volunteers.<br>
-      Christmas Day, Friday, December 25, 2026 &middot; Race starts 11 AM &middot; Claremont Lane in front of The Lodge at Old Trail<br>
+      Next Jingle Jog: Christmas Day, Saturday, December 25, 2027 &middot; 11 AM &middot; Claremont Lane in front of The Lodge at Old Trail<br>
       Benefiting <a href="https://www.crozetunitedmethodist.com/grace-grocery/" target="_blank" rel="noopener">Grace Grocery</a>.
     </div>
   </footer>
